@@ -1,0 +1,6 @@
+{
+  "name": "Feliz Navidad José Gabriel",
+  "description": "Árbol de Navidad 3D minimalista con cajitas de regalo para José Gabriel, de Carol.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
